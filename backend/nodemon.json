@@ -1,0 +1,22 @@
+{
+  "watch": [
+    "server.js",
+    "controllers",
+    "routes",
+    "models",
+    "middleware",
+    "config",
+    "utils"
+  ],
+  "ignore": [
+    "uploads/**",
+    "scratch/**",
+    "node_modules/**",
+    "*.log",
+    ".env",
+    "test-results/**"
+  ],
+  "ext": "js,json",
+  "delay": 1000,
+  "legacyWatch": false
+}
